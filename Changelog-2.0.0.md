@@ -1,1 +1,2 @@
 - Updated mod metadata
+- Fixed: Players flying in creative, fall after dimension teleport
