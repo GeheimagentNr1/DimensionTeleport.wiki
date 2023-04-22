@@ -1,7 +1,7 @@
 Welcome to the Dimension Teleport wiki!  
 
 This is a Minecraft Forge mod.  
-It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dimension-teleport).
+It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dimension-teleport) and [Modrinth](https://modrinth.com/mod/dimension-teleport).  
 
 ## Versions
 * [[1.X.X]]
