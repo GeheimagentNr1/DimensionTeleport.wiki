@@ -1,0 +1,4 @@
+- Prepared compatibility for minecraft version 1.21.2+ (Minecraft 1.21.1 only)
+- Add compatibility for minecraft version 1.21.2 - 1.21.10
+- Add compatibility for minecraft version 1.21.11
+- Add compatibility for minecraft version 26.1 - 26.3
